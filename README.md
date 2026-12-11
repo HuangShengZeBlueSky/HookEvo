@@ -1,5 +1,7 @@
 # HookEvo: A Framework for Coordinated Plugin Evolution on Hook-Enabled Agent Runtimes
 
+**Accepted at the AAAI 2027 Trust4RSI-Agent Workshop** (acceptance rate 30.7%).
+
 [![HookEvo: coordinated plugin evolution for tool-using agents](website/cover.png)](https://huangshengzebluesky.github.io/HookEvo/)
 
 HookEvo searches for task-specific plugins around a frozen language-model agent. A separate improver reads execution traces and proposes a patch. One patch can change both the handler that records a tool result and the handler that uses it later in the episode. DeepSeek Harness provides the runtime and lifecycle hooks.

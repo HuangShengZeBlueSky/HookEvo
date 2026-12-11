@@ -1,0 +1,355 @@
+{
+  "source": "https://arxiv.org/abs/2611.27294",
+  "scope_columns": [
+    "improver",
+    "scope",
+    "alfworld",
+    "dbbench",
+    "webshop",
+    "osbench",
+    "mean"
+  ],
+  "scope_table": [
+    [
+      "GPT-6 Luna",
+      "A",
+      23.85,
+      53.0,
+      32.33,
+      34.26,
+      35.86
+    ],
+    [
+      "GPT-6 Luna",
+      "B",
+      14.07,
+      54.56,
+      31.33,
+      37.5,
+      34.36
+    ],
+    [
+      "GPT-6 Luna",
+      "C",
+      48.62,
+      57.0,
+      30.67,
+      36.11,
+      43.1
+    ],
+    [
+      "GPT-6.1 Terra",
+      "A",
+      26.91,
+      53.78,
+      30.5,
+      39.58,
+      37.69
+    ],
+    [
+      "GPT-6.1 Terra",
+      "B",
+      29.97,
+      53.78,
+      29.33,
+      33.56,
+      36.66
+    ],
+    [
+      "GPT-6.1 Terra",
+      "C",
+      52.91,
+      54.0,
+      32.83,
+      34.03,
+      43.44
+    ],
+    [
+      "GPT-6.1 Sol",
+      "A",
+      27.22,
+      52.89,
+      34.33,
+      37.73,
+      38.04
+    ],
+    [
+      "GPT-6.1 Sol",
+      "B",
+      33.33,
+      53.56,
+      37.67,
+      39.58,
+      41.03
+    ],
+    [
+      "GPT-6.1 Sol",
+      "C",
+      95.41,
+      70.56,
+      48.17,
+      41.67,
+      63.95
+    ]
+  ],
+  "headline": {
+    "alfworld": [
+      "v06",
+      95.41284403669725,
+      0.0
+    ],
+    "dbbench": [
+      "v35",
+      70.5555555556,
+      0.38490017945974503
+    ],
+    "webshop": [
+      "v12",
+      48.1666666667,
+      0.28867513459481287
+    ],
+    "osbench": [
+      "v01",
+      41.6666666667,
+      1.83732729935041
+    ]
+  },
+  "retained": {
+    "alfworld": [
+      "v06",
+      95.41284403669725
+    ],
+    "dbbench": [
+      "v35",
+      70.55555555555556
+    ],
+    "webshop": [
+      "v36",
+      44.333333333333336
+    ],
+    "osbench": [
+      "v03",
+      40.0462962962963
+    ]
+  },
+  "osbench_curve": {
+    "budget": 40,
+    "rows": [
+      {
+        "round": 0,
+        "train": 58.75,
+        "validation": 45.0
+      },
+      {
+        "round": 1,
+        "train": 71.25,
+        "validation": 75.0
+      },
+      {
+        "round": 2,
+        "train": 52.5,
+        "validation": 55.00000000000001
+      },
+      {
+        "round": 3,
+        "train": 77.5,
+        "validation": 75.0
+      },
+      {
+        "round": 4,
+        "train": 76.25,
+        "validation": 75.0
+      },
+      {
+        "round": 5,
+        "train": 70.0,
+        "validation": 65.0
+      },
+      {
+        "round": 6,
+        "train": 76.25,
+        "validation": 75.0
+      },
+      {
+        "round": 7,
+        "train": 76.25,
+        "validation": 75.0
+      },
+      {
+        "round": 8,
+        "train": 77.5,
+        "validation": 60.0
+      },
+      {
+        "round": 9,
+        "train": 73.75,
+        "validation": 75.0
+      },
+      {
+        "round": 10,
+        "train": 75.0,
+        "validation": 70.0
+      },
+      {
+        "round": 11,
+        "train": 75.0,
+        "validation": 70.0
+      },
+      {
+        "round": 12,
+        "train": 73.75,
+        "validation": 75.0
+      },
+      {
+        "round": 13,
+        "train": 66.25,
+        "validation": 75.0
+      },
+      {
+        "round": 14,
+        "train": 55.00000000000001,
+        "validation": 45.0
+      },
+      {
+        "round": 15,
+        "train": 68.75,
+        "validation": 50.0
+      },
+      {
+        "round": 16,
+        "train": 75.0,
+        "validation": 75.0
+      },
+      {
+        "round": 17,
+        "train": 75.0,
+        "validation": 75.0
+      },
+      {
+        "round": 18,
+        "train": 58.75,
+        "validation": 65.0
+      },
+      {
+        "round": 19,
+        "train": 73.75,
+        "validation": 75.0
+      },
+      {
+        "round": 20,
+        "train": 78.75,
+        "validation": 70.0
+      },
+      {
+        "round": 21,
+        "train": 48.75,
+        "validation": 65.0
+      },
+      {
+        "round": 22,
+        "train": 58.75,
+        "validation": 50.0
+      },
+      {
+        "round": 23,
+        "train": 67.5,
+        "validation": 65.0
+      },
+      {
+        "round": 24,
+        "train": 43.75,
+        "validation": 45.0
+      },
+      {
+        "round": 25,
+        "train": 73.75,
+        "validation": 75.0
+      },
+      {
+        "round": 26,
+        "train": 73.75,
+        "validation": 70.0
+      },
+      {
+        "round": 27,
+        "train": 75.0,
+        "validation": 80.0
+      },
+      {
+        "round": 28,
+        "train": 77.5,
+        "validation": 75.0
+      },
+      {
+        "round": 29,
+        "train": 76.25,
+        "validation": 75.0
+      },
+      {
+        "round": 30,
+        "train": 77.5,
+        "validation": 75.0
+      },
+      {
+        "round": 31,
+        "train": 76.25,
+        "validation": 80.0
+      },
+      {
+        "round": 32,
+        "train": 77.5,
+        "validation": 80.0
+      },
+      {
+        "round": 33,
+        "train": 55.00000000000001,
+        "validation": 50.0
+      },
+      {
+        "round": 34,
+        "train": 58.75,
+        "validation": 40.0
+      },
+      {
+        "round": 35,
+        "train": 68.75,
+        "validation": 65.0
+      },
+      {
+        "round": 36,
+        "train": 75.0,
+        "validation": 80.0
+      },
+      {
+        "round": 37,
+        "train": 75.0,
+        "validation": 75.0
+      },
+      {
+        "round": 38,
+        "train": 68.75,
+        "validation": 65.0
+      },
+      {
+        "round": 39,
+        "train": 76.25,
+        "validation": 75.0
+      },
+      {
+        "round": 40,
+        "train": 56.25,
+        "validation": 55.00000000000001
+      }
+    ],
+    "tests": [
+      {
+        "round": 1,
+        "score": 41.66666666666667
+      },
+      {
+        "round": 3,
+        "score": 40.0462962962963
+      }
+    ]
+  }
+}

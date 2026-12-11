@@ -12,6 +12,10 @@ HookEvo searches for task-specific plugins around a frozen language-model agent.
 
 [![Figure 1. What a candidate can change](figures/intro-hookevo-scope.png)](figures/intro-hookevo-scope.png)
 
+## Reproduce the experiment tables
+
+Run `python3 scripts/paper_experiments.py` from the repository root, then open `runs/paper-experiments.html`. The report includes the published Sol-C scores, the 4B improver-by-scope study, the component ablation protocol, measured checkpoint curves and matched-budget cost comparisons. See [the experiment guide](configs/paper/README.md) for real frozen replays and the three-solver evaluation entry point.
+
 ## Main leaderboard
 
 HookEvo achieves the highest held-out success among the Qwen3-4B-family methods in the table on all four benchmarks. On DBBench it reaches **70.56%**, up **6.45 percentage points** from the local Life-Harness rerun.
